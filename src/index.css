@@ -1,0 +1,83 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* Purple Theme Customizations */
+@theme {
+  --color-primary-50: #faf5ff;
+  --color-primary-100: #f3e8ff;
+  --color-primary-200: #e9d5ff;
+  --color-primary-300: #d8b4fe;
+  --color-primary-400: #c084fc;
+  --color-primary-500: #a855f7;
+  --color-primary-600: #9333ea;
+  --color-primary-700: #7e22ce;
+  --color-primary-800: #6b21a8;
+  --color-primary-900: #581c87;
+  --color-primary-950: #3b0764;
+
+  /* Set purple as default colors */
+  --color-background: var(--color-primary-50);
+  --color-foreground: var(--color-gray-900);
+  
+  /* Card colors */
+  --color-card: var(--color-white);
+  --color-card-foreground: var(--color-gray-900);
+  
+  /* Border colors */
+  --color-border: var(--color-primary-200);
+  
+  /* Input colors */
+  --color-input: var(--color-primary-100);
+  
+  /* Ring colors */
+  --color-ring: var(--color-primary-500);
+  
+  /* Border radius */
+  --radius-lg: 0.75rem;
+  --radius-md: 0.5rem;
+  --radius-sm: 0.25rem;
+}
+
+/* Custom classes for purple theme */
+.purple-gradient {
+  background: linear-gradient(135deg, var(--color-primary-600) 0%, var(--color-primary-800) 100%);
+}
+
+.text-gradient-purple {
+  background: linear-gradient(135deg, var(--color-primary-600) 0%, var(--color-primary-800) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.shadow-purple-glow {
+  box-shadow: 0 10px 30px -5px color-mix(in srgb, var(--color-primary-500) 25%, transparent);
+}
+
+.hover\:shadow-purple-glow:hover {
+  box-shadow: 0 20px 40px -10px color-mix(in srgb, var(--color-primary-500) 35%, transparent);
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-primary-50);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, var(--color-primary-500), var(--color-primary-700));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, var(--color-primary-600), var(--color-primary-800));
+}
